@@ -1,0 +1,9 @@
+{
+  "name": "vyana-life-operating-system",
+  "version": "0.2.0",
+  "private": true,
+  "description": "VYANA \u2014 a cinematic Life Operating System prototype with a Node backend.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
